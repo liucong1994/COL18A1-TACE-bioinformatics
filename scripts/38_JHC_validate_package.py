@@ -29,14 +29,16 @@ with zipfile.ZipFile(OUT/"Manuscript_JHC.docx") as z:
     assert "out-of-bootstrap" in text and "module-score–adjusted" in text and "optimistic internal upper bounds" in text
     assert "prespecified" not in text.lower()
     assert "Verified author names" not in text and "The research team must supply" not in text
-    assert 'w:fill="FFF2CC"' in xml and "Public archival repository / Zenodo DOI" in text
+    assert 'w:fill="FFF2CC"' in xml and "https://github.com/liucong1994/COL18A1-TACE-bioinformatics" in text
+    assert "Hui Zhang" in text and "Jianyu Wang" in text and "Long Liu" in text and "Lei Yuan" in text
+    assert "XWKYHT20240066" in text and "Public archival repository / Zenodo DOI" not in text
 with zipfile.ZipFile(OUT/"Supplementary_Material_JHC.docx") as z:
     st="".join(re.findall(r"<w:t[^>]*>(.*?)</w:t>",z.read("word/document.xml").decode()))
     for n in range(1,8):assert f"Supplementary Note {n}." in st,n
     for n in range(1,15):assert f"Supplementary Figure S{n}." in st,n
 # Check the final visible cover, not the earlier superseded rendering.
 visual={}
-for label,folder in [("manuscript","manuscript_latest"),("supplement","supplement_latest"),("cover","cover_latest"),("reviewers","reviewers"),("metadata","metadata_latest"),("response","response"),("provenance","provenance")]:
+for label,folder in [("manuscript","manuscript_latest"),("supplement","supplement_latest"),("cover","cover_final"),("reviewers","reviewers"),("metadata","metadata_latest"),("response","response_final"),("provenance","provenance")]:
     d=OUT/"quality_control"/folder;q=json.loads((d/"report.json").read_text(encoding="utf-8"))
     assert q["fidelity"]["byCategory"]["content-loss"]==0 and not q["nearBlankPages"]
     assert not [p for p in q["pageFiles"] if p.get("clipped")]
@@ -66,7 +68,7 @@ sig=json.loads((BASE/"results"/"JHC_final"/"published_signature_reevaluation"/"P
 assert set(sig["signatures"])=={"ANN4","SVM10","TFS5"}
 assert all(v["genes_available_n"]==len(v["genes"]) for v in sig["signatures"].values())
 cw=pd.read_csv(OUT/"Reference_crosswalk_JHC.csv");assert len(cw)==41 and cw.new_number.tolist()==list(range(1,42)) and cw.source_master_number.nunique()==41
-report={"technical_validation_passed":True,"article_type":"Original Research","abstract_words":qc["abstract_words"],"plain_language_summary_words":qc["plain_language_summary_words"],"main_text_words":qc["main_text_words_including_methods_and_figure_table_labels"],"main_figures":3,"main_tables":1,"references_cited":qc["references_cited"],"result_workbook_sheets":75,"supplementary_figure_sets":14,"patient_bootstrap_completed":500,"visual_qa_complete":True,"visual_qa_note":"Current manuscript, supplement, cover, reviewer, metadata, response and provenance documents all passed final-view visual QA.","visual_qa":visual,"figure_qc":figqc,"word_footnotes_for_references":False,"pasted_figures_in_main":False,"simulated_or_wetlab_content":False,"author_verification_required":["Author names/order/affiliations/ORCID/corresponding-author contacts","Author-specific contributions and all-author approval","Funding and sponsor roles","Financial and non-financial competing interests","Preprint status and local institutional policy","Reviewer conflict screening"]}
+report={"technical_validation_passed":True,"article_type":"Original Research","abstract_words":qc["abstract_words"],"plain_language_summary_words":qc["plain_language_summary_words"],"main_text_words":qc["main_text_words_including_methods_and_figure_table_labels"],"main_figures":3,"main_tables":1,"references_cited":qc["references_cited"],"result_workbook_sheets":75,"supplementary_figure_sets":14,"patient_bootstrap_completed":500,"visual_qa_complete":True,"visual_qa_note":"Current manuscript, supplement, cover, reviewer, metadata, response and provenance documents all passed final-view visual QA.","visual_qa":visual,"figure_qc":figqc,"word_footnotes_for_references":False,"pasted_figures_in_main":False,"simulated_or_wetlab_content":False,"author_verification_required":["ORCID identifiers and official English institution name/street address/postcode","Author-specific contributions and all-author approval","Financial and non-financial competing interests","Preprint status and local institutional policy","Reviewer conflict screening"]}
 (OUT/"交付核验记录_JHC.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
 archive=BASE.parent/"COL18A1_JHC_最终投稿包.zip"
 include=[]

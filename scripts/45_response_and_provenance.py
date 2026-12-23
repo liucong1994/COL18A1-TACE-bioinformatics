@@ -13,7 +13,7 @@ def newdoc(title):
  d=Document();s=d.sections[0];s.top_margin=s.bottom_margin=s.left_margin=s.right_margin=Cm(2.54)
  for name in ["Normal","Title","Heading 1","Heading 2"]:
   st=d.styles[name];st.font.name="Times New Roman";st.font.size=Pt(11 if name=="Normal" else 14);st._element.rPr.rFonts.set(qn("w:eastAsia"),"SimSun")
- d.styles["Normal"].paragraph_format.line_spacing=1.35;d.styles["Normal"].paragraph_format.space_after=Pt(7)
+ d.styles["Normal"].paragraph_format.line_spacing=1.18;d.styles["Normal"].paragraph_format.space_after=Pt(5)
  d.add_heading(title,0);return d
 responses=[
 ("Major 1. DeLong inference on pooled cross-validation predictions","I agree. Fixed-model and independent-test-sample assumptions are not satisfied by pooled out-of-fold predictions from overlapping training sets. DeLong P values and intervals have therefore been removed from the primary inference and are retained only as clearly labelled exploratory legacy output.","Methods—Response models and internal evaluation; Results; Figure 1; Supplementary Note 5"),
@@ -40,7 +40,7 @@ d.save(OUT/"Response_to_Reviewers_JHC.docx")
 # Provenance document does not pretend to be a prospective protocol.
 d=newdoc("Analysis Plan and Provenance")
 d.add_paragraph("Document generated during revision: "+datetime.now().astimezone().isoformat(timespec="seconds"))
-d.add_paragraph("This document records analysis provenance. It is not a prospectively registered protocol and does not establish an initial-commit timestamp. No public repository or DOI has been created or claimed.")
+d.add_paragraph("This document records analysis provenance. It is not a prospectively registered protocol and does not establish an initial-commit timestamp. Analysis code and reproducibility files are publicly archived at https://github.com/liucong1994/COL18A1-TACE-bioinformatics; no DOI is claimed.")
 d.add_heading("Analyst-fixed elements in the current analysis pipeline",1)
 for x in ["Forty-five-gene collagen-family list and highest-mean-expression probe rule.","GSE89377 cirrhosis/normal and hepatitis/normal contrasts and ordered normal–hepatitis–cirrhosis analysis.","GSE104580 nonresponse-minus-response effect direction and response as the positive ROC class.","COL18A1 exclusion from modules, gene-level Z standardization and module averaging.","Nested-CV fold structure, random seeds, quality-control rules and analyst-fixed decision-curve threshold grid."]:d.add_paragraph(x)
 d.add_heading("Complete module definitions",1)
