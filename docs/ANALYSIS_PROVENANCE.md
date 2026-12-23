@@ -1,6 +1,6 @@
 # Analysis provenance
 
-This document records analysis provenance. It is not a prospectively registered protocol and does not establish an initial-commit timestamp. No public Zenodo DOI is claimed.
+This document records analysis provenance. It is not a prospectively registered protocol and does not establish an initial-commit timestamp. Analysis code and reproducibility files are publicly archived at https://github.com/liucong1994/COL18A1-TACE-bioinformatics. No DOI is claimed.
 
 ## Analyst-fixed elements in the current pipeline
 

@@ -12,7 +12,7 @@ This repository contains analysis code and provenance documentation only. It doe
 - Complete patient-level bootstrap with full model refitting and out-of-bootstrap evaluation (500 resamples).
 - ANN4, SVM10 and TFS5 fixed-list internal benchmarks and gene-set-by-module overlap audit.
 - Patient-aware single-cell localization in GSE125449 and GSE149614, plus CellPhoneDB v5.0.1 candidate interactions.
-- TCGA-LIHC and GSE14520 directional coherence and survival benchmarking.
+- TCGA-LIHC, GSE14520 and Ishak negative-control analyses.
 - Public HPA IHC, paired DIA-MS and CPTAC-LIHC nRPX protein analyses, including tie and small-sample sensitivity checks.
 - Analysis provenance and a prepared response-to-reviewers document.
 
@@ -38,4 +38,4 @@ Public data are available from NCBI GEO (GSE89377, GSE104580, GSE125449, GSE1496
 
 ## Manuscript and administrative information
 
-The corresponding manuscript is accompanied by editable result workbooks and publication figures. Author, affiliation and funding statements are completed in the submission files. Repository creation alone does not establish a prospective protocol or Zenodo DOI.
+The corresponding manuscript is accompanied by editable result workbooks and publication figures. The authors are Hui Zhang, Jianyu Wang and Long Liu (co-first authors), Xiaoyang Xu, Chen Zhao and Lei Yuan (corresponding author; yuanlei83@163.com), all from the Department of Interventional Radiology, Xuzhou Cancer Hospital. Funding: Xuzhou Municipal Health Commission Science and Technology Project (General Project XWKYHT20240066). Repository creation alone does not establish a prospective protocol or DOI.
