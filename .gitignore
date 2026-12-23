@@ -1,0 +1,42 @@
+# Raw and high-volume data
+raw/
+data/raw/
+*.bam
+*.fastq
+*.fq
+*.CEL
+*.h5ad
+*.mtx
+*.rda
+*.RData
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node and document build dependencies
+node_modules/
+.deps/
+tools/
+
+# Visual-rendering and package outputs
+quality_control/
+*.zip
+*.sha256
+*.pdf
+*.tiff
+*.png
+
+# Temporary and signed download material
+*signedURL*
+*fresh_url*
+*PDC_environment.js
+*PDC_main.js
+*PDC_swagger-spec.js
+
+# OS / editor files
+.DS_Store
+Thumbs.db

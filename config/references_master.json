@@ -1,0 +1,410 @@
+[
+  {
+    "number": 1,
+    "citation": "Bray F, Laversanne M, Sung H, et al. Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. CA Cancer J Clin. 2024;74(3):229–263.",
+    "doi": "10.3322/caac.21834",
+    "pmid": "38572751",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38572751/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 2,
+    "citation": "Reig M, Sanduzzi-Zamparelli M, Forner A, et al. BCLC strategy for prognosis prediction and treatment recommendations: The 2026 update. J Hepatol. 2026;84(3):631–654.",
+    "doi": "10.1016/j.jhep.2025.10.020",
+    "pmid": "41151697",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41151697/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 3,
+    "citation": "Llovet JM, De Baere T, Kulik L, et al. Locoregional therapies in the era of molecular and immune treatments for hepatocellular carcinoma. Nat Rev Gastroenterol Hepatol. 2021;18(5):293–313.",
+    "doi": "10.1038/s41575-020-00395-0",
+    "pmid": "33510460",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33510460/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 4,
+    "citation": "Kisseleva T, Brenner D. Molecular and cellular mechanisms of liver fibrosis and its regression. Nat Rev Gastroenterol Hepatol. 2021;18(3):151–166.",
+    "doi": "10.1038/s41575-020-00372-7",
+    "pmid": "33128017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33128017/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 5,
+    "citation": "Affo S, Yu LX, Schwabe RF. The Role of Cancer-Associated Fibroblasts and Fibrosis in Liver Cancer. Annu Rev Pathol. 2017;12:153–186.",
+    "doi": "10.1146/annurev-pathol-052016-100322",
+    "pmid": "27959632",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27959632/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 6,
+    "citation": "Ding DY, Jiang SY, Zu YX, et al. Collagen in hepatocellular carcinoma: A novel biomarker and therapeutic target. Hepatol Commun. 2024;8(7):e0489.",
+    "doi": "10.1097/HC9.0000000000000489",
+    "pmid": "38967581",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38967581/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 7,
+    "citation": "O'Reilly MS, Boehm T, Shing Y, et al. Endostatin: an endogenous inhibitor of angiogenesis and tumor growth. Cell. 1997;88(2):277–285.",
+    "doi": "10.1016/S0092-8674(00)81848-6",
+    "pmid": "9008168",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9008168/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 8,
+    "citation": "Hu TH, Huang CC, Wu CL, et al. Increased endostatin/collagen XVIII expression correlates with elevated VEGF level and poor prognosis in hepatocellular carcinoma. Mod Pathol. 2005;18(5):663–672.",
+    "doi": "10.1038/modpathol.3800336",
+    "pmid": "15605080",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15605080/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 9,
+    "citation": "Jia JD, Bauer M, Sedlaczek N, et al. Modulation of collagen XVIII/endostatin expression in lobular and biliary rat liver fibrogenesis. J Hepatol. 2001;35(3):386–391.",
+    "doi": "10.1016/S0168-8278(01)00134-9",
+    "pmid": "11592600",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11592600/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 10,
+    "citation": "Grewal T, Buechler C. Anti-Angiogenic Features of Endostatin in Obesity, Liver Fibrosis, and Hepatocellular Carcinoma. Biomedicines. 2026;14(3):734.",
+    "doi": "10.3390/biomedicines14030734",
+    "pmid": "41898378",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41898378/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 11,
+    "citation": "Shen Q, Eun JW, Lee K, et al. Barrier to autointegration factor 1, procollagen-lysine, 2-oxoglutarate 5-dioxygenase 3, and splicing factor 3b subunit 4 as early-stage cancer decision markers and drivers of hepatocellular carcinoma. Hepatology. 2018;67(4):1360–1377.",
+    "doi": "10.1002/hep.29606",
+    "pmid": "29059470",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29059470/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 12,
+    "citation": "Ma L, Hernandez MO, Zhao Y, et al. Tumor Cell Biodiversity Drives Microenvironmental Reprogramming in Liver Cancer. Cancer Cell. 2019;36(4):418–430.e6.",
+    "doi": "10.1016/j.ccell.2019.08.007",
+    "pmid": "31588021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31588021/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 13,
+    "citation": "Lu Y, Yang A, Quan C, et al. A single-cell atlas of the multicellular ecosystem of primary and metastatic hepatocellular carcinoma. Nat Commun. 2022;13(1):4594.",
+    "doi": "10.1038/s41467-022-32283-3",
+    "pmid": "35933472",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35933472/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 14,
+    "citation": "Wang C, Leng B, You R, et al. A Transcriptomic Biomarker for Predicting the Response to TACE Correlates with the Tumor Microenvironment and Radiomics Features in Hepatocellular Carcinoma. J Hepatocell Carcinoma. 2024;11:2321–2337.",
+    "doi": "10.2147/JHC.S480540",
+    "pmid": "39619603",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39619603/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 15,
+    "citation": "Cancer Genome Atlas Research Network. Comprehensive and Integrative Genomic Characterization of Hepatocellular Carcinoma. Cell. 2017;169(7):1327–1341.e23.",
+    "doi": "10.1016/j.cell.2017.05.046",
+    "pmid": "28622513",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28622513/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 16,
+    "citation": "Lencioni R, Llovet JM. Modified RECIST (mRECIST) assessment for hepatocellular carcinoma. Semin Liver Dis. 2010;30(1):52–60.",
+    "doi": "10.1055/s-0030-1247132",
+    "pmid": "20175033",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20175033/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 17,
+    "citation": "Llovet JM, Lencioni R. mRECIST for HCC: Performance and novel refinements. J Hepatol. 2020;72(2):288–306.",
+    "doi": "10.1016/j.jhep.2019.09.026",
+    "pmid": "31954493",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31954493/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 18,
+    "citation": "Efremova M, Vento-Tormo M, Teichmann SA, Vento-Tormo R. CellPhoneDB: inferring cell-cell communication from combined expression of multi-subunit ligand-receptor complexes. Nat Protoc. 2020;15(4):1484–1506.",
+    "doi": "10.1038/s41596-020-0292-x",
+    "pmid": "32103204",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32103204/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 19,
+    "citation": "Ritchie ME, Phipson B, Wu D, et al. limma powers differential expression analyses for RNA-sequencing and microarray studies. Nucleic Acids Res. 2015;43(7):e47.",
+    "doi": "10.1093/nar/gkv007",
+    "pmid": "25605792",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25605792/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 20,
+    "citation": "Varma S, Simon R. Bias in error estimation when using cross-validation for model selection. BMC Bioinformatics. 2006;7:91.",
+    "doi": "10.1186/1471-2105-7-91",
+    "pmid": "16504092",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16504092/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 21,
+    "citation": "McShane LM, Altman DG, Sauerbrei W, et al. Reporting recommendations for tumor marker prognostic studies. J Clin Oncol. 2005;23(36):9067–9072.",
+    "doi": "10.1200/JCO.2004.01.0454",
+    "pmid": "16172462",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16172462/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 22,
+    "citation": "von Elm E, Altman DG, Egger M, et al. The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) statement: guidelines for reporting observational studies. Lancet. 2007;370(9596):1453–1457.",
+    "doi": "10.1016/S0140-6736(07)61602-X",
+    "pmid": "18064739",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18064739/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 23,
+    "citation": "Huang B, Huang M, Li Q. Cancer-Associated Fibroblasts Promote Angiogenesis of Hepatocellular Carcinoma by VEGF-Mediated EZH2/VASH1 Pathway. Technol Cancer Res Treat. 2019;18:1533033819879905.",
+    "doi": "10.1177/1533033819879905",
+    "pmid": "31757187",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31757187/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 24,
+    "citation": "Zhao Q, Molina-Portela MDP, Parveen A, et al. Heterogeneity and chimerism of endothelial cells revealed by single-cell transcriptome in orthotopic liver tumors. Angiogenesis. 2020;23(4):581–597.",
+    "doi": "10.1007/s10456-020-09727-9",
+    "pmid": "32440964",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32440964/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 25,
+    "citation": "Sacco R, Tapete G, Simonetti N, et al. Transarterial chemoembolization for the treatment of hepatocellular carcinoma: a review. J Hepatocell Carcinoma. 2017;4:105–110.",
+    "doi": "10.2147/JHC.S103661",
+    "pmid": "28795053",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28795053/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 26,
+    "citation": "Osorio D, Zhong Y, Li G, et al. scTenifoldKnk: An efficient virtual knockout tool for gene function predictions via single-cell gene regulatory network perturbation. Patterns (N Y). 2022;3(3):100434.",
+    "doi": "10.1016/j.patter.2022.100434",
+    "pmid": "35510185",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35510185/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 27,
+    "citation": "Roessler S, Jia HL, Budhu A, et al. A unique metastasis gene signature enables prediction of tumor relapse in early-stage hepatocellular carcinoma patients. Cancer Res. 2010;70(24):10202–10212.",
+    "doi": "10.1158/0008-5472.CAN-10-2607",
+    "pmid": "21159642",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21159642/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 28,
+    "citation": "Zhang G, Xiao Y, Zhang X, et al. Dissecting a hypoxia-related angiogenic gene signature for predicting prognosis and immune status in hepatocellular carcinoma. Front Oncol. 2022;12:978050.",
+    "doi": "10.3389/fonc.2022.978050",
+    "pmid": "36110938",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36110938/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 29,
+    "citation": "Becht E, Giraldo NA, Lacroix L, et al. Estimating the population abundance of tissue-infiltrating immune and stromal cell populations using gene expression. Genome Biol. 2016;17(1):218.",
+    "doi": "10.1186/s13059-016-1070-5",
+    "pmid": "27765066",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27765066/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 30,
+    "citation": "Subramanian A, Tamayo P, Mootha VK, et al. Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles. Proc Natl Acad Sci U S A. 2005;102(43):15545–15550.",
+    "doi": "10.1073/pnas.0506580102",
+    "pmid": "16199517",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16199517/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 31,
+    "citation": "Liberzon A, Subramanian A, Pinchback R, et al. Molecular signatures database (MSigDB) 3.0. Bioinformatics. 2011;27(12):1739–1740.",
+    "doi": "10.1093/bioinformatics/btr260",
+    "pmid": "21546393",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21546393/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 32,
+    "citation": "Yao T, Hu W, Chen J, et al. Collagen XV mediated the epithelial-mesenchymal transition to inhibit hepatocellular carcinoma metastasis. J Gastrointest Oncol. 2022;13(5):2472–2484.",
+    "doi": "10.21037/jgo-22-299",
+    "pmid": "36388672",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36388672/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 33,
+    "citation": "Xiang X, Shetty K, Yu H, et al. Serum Proteomic Profile Based on the TGF-β Pathway Stratifies Risk of Hepatocellular Carcinoma. Liver Int. 2025;45(10):e70325.",
+    "doi": "10.1111/liv.70325",
+    "pmid": "40919824",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40919824/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 34,
+    "citation": "Xu Q, Gu J, Lv Y, et al. Angiogenesis for tumor vascular normalization of Endostar on hepatoma 22 tumor-bearing mice is involved in the immune response. Oncol Lett. 2018;15(3):3437–3446.",
+    "doi": "10.3892/ol.2018.7734",
+    "pmid": "29467868",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29467868/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 35,
+    "citation": "Zhao X, Pan J, Song Y, et al. Recombined human endostatin (Endostar) enhances cisplatin delivery and potentiates chemotherapy by decompressing colorectal cancer vessels. Int J Clin Exp Pathol. 2017;10(11):10792–10801.",
+    "doi": "",
+    "pmid": "31966422",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31966422/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 36,
+    "citation": "Tang H, Sailo B, Shang X, et al. SPINK1-COL18A1 crosstalk shapes epigenome and drives cancer stemness in pancreatic ductal adenocarcinoma. Cell Rep. 2026;45(9):117806.",
+    "doi": "10.1016/j.celrep.2026.117806",
+    "pmid": "42611708",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42611708/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 37,
+    "citation": "Hsieh MY, Lin ZY, Chuang WL. Serial serum VEGF-A, angiopoietin-2, and endostatin measurements in cirrhotic patients with hepatocellular carcinoma treated by transcatheter arterial chemoembolization. Kaohsiung J Med Sci. 2011;27(8):314–322.",
+    "doi": "10.1016/j.kjms.2011.03.008",
+    "pmid": "21802642",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21802642/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 38,
+    "citation": "He Q, Yang J, Jin Y. Development and Validation of TACE Refractoriness-Related Diagnostic and Prognostic Scores and Characterization of Tumor Microenvironment Infiltration in Hepatocellular Carcinoma. Front Immunol. 2022;13:869993.",
+    "doi": "10.3389/fimmu.2022.869993",
+    "pmid": "35493518",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35493518/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 39,
+    "citation": "Cong T, Yang C, Cao Q, et al. The Role of GNMT and MMP12 Expression in Determining TACE Efficacy: Validation at Transcription and Protein Levels. J Hepatocell Carcinoma. 2024;11:95–111.",
+    "doi": "10.2147/JHC.S441179",
+    "pmid": "38250306",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38250306/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 40,
+    "citation": "Zhang C, Hu Q, Meng H, et al. Integrative Multi-Omics and Functional Validation Reveal the Role of the TACE Refractoriness-Associated Gene ATP1B3 in Hepatocellular Carcinoma. J Hepatocell Carcinoma. 2025;12:2565–2583.",
+    "doi": "10.2147/JHC.S537990",
+    "pmid": "41293558",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41293558/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 41,
+    "citation": "Li J, Wang X, Zheng K, et al. The clinical significance of collagen family gene expression in esophageal squamous cell carcinoma. PeerJ. 2019;7:e7705.",
+    "doi": "10.7717/peerj.7705",
+    "pmid": "31598423",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31598423/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 42,
+    "citation": "Xin J, Mark A, Afrasiabi C, et al. High-performance web services for querying gene and variant annotation. Genome Biol. 2016;17(1):91.",
+    "doi": "10.1186/s13059-016-0953-9",
+    "pmid": "27154141",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27154141/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 43,
+    "citation": "Smyth GK. Linear models and empirical Bayes methods for assessing differential expression in microarray experiments. Stat Appl Genet Mol Biol. 2004;3:Article3.",
+    "doi": "10.2202/1544-6115.1027",
+    "pmid": "16646809",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16646809/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 44,
+    "citation": "Collins GS, Moons KGM, Dhiman P, et al. TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods. BMJ. 2024;385:e078378.",
+    "doi": "10.1136/bmj-2023-078378",
+    "pmid": "38626948",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38626948/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 45,
+    "citation": "Yue L, Jiang W, Li S, et al. Spatial distribution of the proteome in the human body and in cancers. Nature. 2026;656(8126):227–236.",
+    "doi": "10.1038/s41586-026-10660-y",
+    "pmid": "42310461",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42310461/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 46,
+    "citation": "Pontén F, Jirström K, Uhlen M. The Human Protein Atlas—a tool for pathology. J Pathol. 2008;216(4):387–393.",
+    "doi": "10.1002/path.2440",
+    "pmid": "18853439",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18853439/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 47,
+    "citation": "Xu Q, Wang C, Yin G. Immune-related gene signature to predict TACE refractoriness in patients with hepatocellular carcinoma based on artificial neural network. Front Genet. 2023;13:993509.",
+    "doi": "10.3389/fgene.2022.993509",
+    "pmid": "36685822",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36685822/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 48,
+    "citation": "Tang Y, Wu Y, Xue M, et al. A 10-Gene Signature Identified by Machine Learning for Predicting the Response to Transarterial Chemoembolization in Patients with Hepatocellular Carcinoma. J Oncol. 2022;2022:3822773.",
+    "doi": "10.1155/2022/3822773",
+    "pmid": "35111225",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35111225/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 49,
+    "citation": "Xia Z, Zhao W, Liu J, et al. A Three-Gene Signature for Predicting the Prognosis of Patients with Hepatocellular Carcinoma and Identification of PD-184352 as a Potential Drug to Reverse Nonresponse to TACE. J Oncol. 2022;2022:2704862.",
+    "doi": "10.1155/2022/2704862",
+    "pmid": "36213835",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36213835/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed/PMC or publisher record"
+  },
+  {
+    "number": 50,
+    "citation": "Gao Q, Zhu H, Dong L, et al. Integrated Proteogenomic Characterization of HBV-Related Hepatocellular Carcinoma. Cell. 2019;179(2):561–577.e22.",
+    "doi": "10.1016/j.cell.2019.08.052",
+    "pmid": "31585088",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31585088/",
+    "verification": "Title, journal, year, DOI and PMID checked against PubMed and Cell publisher record"
+  },
+  {
+    "number": 51,
+    "citation": "Wang C, Leng B, You R, et al. A Transcriptomic Biomarker for Predicting the Response to TACE Correlates with the Tumor Microenvironment and Radiomics Features in Hepatocellular Carcinoma. J Hepatocell Carcinoma. 2024;11:2321–2337.",
+    "doi": "10.2147/JHC.S480540",
+    "pmid": "39619603",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39619603/",
+    "verification": "Title, authors, journal, year, DOI, PMID and five-gene list checked against PubMed/PMC and the JHC full text"
+  }
+]

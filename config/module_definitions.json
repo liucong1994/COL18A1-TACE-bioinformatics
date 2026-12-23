@@ -1,0 +1,42 @@
+{
+  "Endothelial": [
+    "VWF",
+    "PECAM1",
+    "CD34",
+    "KDR",
+    "ESAM",
+    "EMCN"
+  ],
+  "CAF_myofibroblast": [
+    "ACTA2",
+    "COL1A1",
+    "COL1A2",
+    "COL3A1",
+    "TAGLN",
+    "PDGFRB"
+  ],
+  "Basement_membrane_ECM": [
+    "LAMA4",
+    "NID1",
+    "COL4A1",
+    "COL4A2"
+  ],
+  "Hypoxia_predefined": [
+    "VEGFA",
+    "SLC2A1",
+    "CA9",
+    "PGK1",
+    "LDHA",
+    "BNIP3",
+    "ENO1",
+    "ALDOA"
+  ],
+  "Neutrophil": [
+    "CSF3R",
+    "CXCR1",
+    "CXCR2",
+    "FCGR3B",
+    "MPO",
+    "ELANE"
+  ]
+}

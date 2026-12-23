@@ -1,0 +1,22 @@
+# Core analysis
+numpy
+pandas
+scipy
+statsmodels
+scikit-learn
+matplotlib
+seaborn
+Pillow
+beautifulsoup4
+openpyxl
+
+# Enrichment and single-cell / communication analyses
+gseapy
+cellphonedb
+
+# Document generation and validation
+python-docx
+lxml
+
+# JavaScript reporting dependency (install separately)
+# npm install docx
