@@ -13,7 +13,7 @@ styles=doc.styles
 for name in ["Normal","Title","Heading 1"]:
     st=styles[name];st.font.name="Times New Roman";st.font.size=Pt(11 if name=="Normal" else 14);st._element.rPr.rFonts.set(qn("w:eastAsia"),"SimSun"
     )
-styles["Normal"].paragraph_format.line_spacing=1.35;styles["Normal"].paragraph_format.space_after=Pt(7)
+styles["Normal"].paragraph_format.line_spacing=1.18;styles["Normal"].paragraph_format.space_after=Pt(5)
 header=sec.header.paragraphs[0];header.text="Journal of Hepatocellular Carcinoma | Cover Letter";header.alignment=WD_ALIGN_PARAGRAPH.CENTER
 for r in header.runs:r.font.size=Pt(8);r.font.color.rgb=None
 title="Stromal–vascular localization without incremental discrimination: COL18A1 and transarterial chemoembolization response in hepatocellular carcinoma"
@@ -27,8 +27,9 @@ f"Supplementary analyses of ANN4, SVM10 and TFS5 are included only to illustrate
 "Calibration and decision curves are explicitly internal diagnostics. No independent TACE validation, clinical utility, causal mechanism or new experimental data are claimed. Kimi (Moonshot AI) assisted with code generation, output organization, figure drafting and language/structure; this is disclosed in the manuscript. No AI tool is an author. The named authors remain responsible for independent review, originality, validity and integrity."
 ]
 for t in paras:doc.add_paragraph(t)
-p=doc.add_paragraph("Corresponding author: ");r=p.add_run("\u00A0"*52);r.font.highlight_color=WD_COLOR_INDEX.YELLOW
+doc.add_paragraph("Corresponding author: Lei Yuan\nDepartment of Interventional Radiology, Xuzhou Cancer Hospital, Xuzhou, Jiangsu Province, China\nEmail: yuanlei83@163.com\nTelephone: +86 18796282276")
+doc.add_paragraph("Analysis code: https://github.com/liucong1994/COL18A1-TACE-bioinformatics")
 doc.add_paragraph("Sincerely,")
-p=doc.add_paragraph("Name and signature: ");r=p.add_run("\u00A0"*52);r.font.highlight_color=WD_COLOR_INDEX.YELLOW
+doc.add_paragraph("Lei Yuan")
 doc.save(OUT/"Cover_Letter_JHC.docx")
 print(OUT/"Cover_Letter_JHC.docx")

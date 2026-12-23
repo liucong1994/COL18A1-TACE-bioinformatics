@@ -55,7 +55,7 @@ tripod=[
 ("Model output","15","OOF probabilities and threshold-0.5 metrics are descriptive only, not a clinical output"),
 ("Training versus evaluation","16","Internal nested CV only; no independent TACE evaluation cohort"),
 ("Ethical approval","17","Public de-identified data; institutional requirements must be confirmed before submission"),
-("Funding","18a","Research team must supply funding information"),
+("Funding","18a","Xuzhou Municipal Health Commission Science and Technology Project (General Project XWKYHT20240066)"),
 ("Conflicts of interest","18b","Research team must declare conflicts"),
 ("Protocol","18c","No formal prospective protocol was prepared"),
 ("Registration","18d","The analysis was not registered"),
@@ -75,10 +75,10 @@ submission=[
 ("Supplementary material","Feasibility notes, methods and supplementary figures","Ready in supplementary file"),
 ("Figures","PDF/SVG plus 400-dpi PNG and 600-dpi TIFF","Ready in figure directory"),
 ("Result tables","Complete machine-readable tables and workbook","Ready in results directory"),
-("Data/code availability","URLs, file hashes, scripts, gene lists and software versions","Ready in reproducibility files"),
-("Authors and affiliations","Names, order, affiliations and corresponding-author details","Research team must complete before submission"),
+("Data/code availability","URLs, file hashes, scripts, gene lists and software versions","Public code: https://github.com/liucong1994/COL18A1-TACE-bioinformatics"),
+("Authors and affiliations","Hui Zhang, Jianyu Wang and Long Liu as co-first authors; Xiaoyang Xu; Chen Zhao; Lei Yuan as corresponding author; Department of Interventional Radiology, Xuzhou Cancer Hospital","Completed from author-supplied information; official English postal details require verification"),
 ("Author approval","All authors approve manuscript and submission","Research team must confirm"),
-("Funding and conflicts","Funding, conflicts and author-contribution statements","Research team must verify"),
+("Funding and conflicts","Funding XWKYHT20240066 inserted; conflicts and author-specific contributions require team verification","Partially completed"),
 ("Target journal","Journal-specific formatting, word limits and article charges","Must be checked against selected journal"),
 ("Administrative declarations","Ethics wording, ORCID, cover-letter signature and submission metadata","Must be confirmed by the research team")]
 with pd.ExcelWriter(OUT/"Reporting_Checklist_v3.xlsx",engine="openpyxl") as w:

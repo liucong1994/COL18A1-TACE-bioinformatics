@@ -53,7 +53,8 @@ mods=[
 ("JHC-specific cover letter","Positions prior JHC TACE work as context without disputing reported performance","Completed"),
 ("Reviewer selection","Three independent-field suggestions; no authors of re-evaluated GSE104580 papers; author conflict check still required","Action required"),
 ("Authorship trust","Qualified clinical/pathology collaboration may be added only if all ICMJE/JHC criteria are met; no honorary authorship","Author decision required"),
-("Administrative declarations","Author names, affiliations, ORCID, contacts, funding, conflicts and approvals cannot be inferred","Author verification required")]
+("Administrative declarations","Six authors, three equal first authors, corresponding-author contacts and XWKYHT20240066 funding have been inserted. ORCID, detailed postal address, author-specific contributions, competing interests and all-author approval still require verification","Author verification required"),
+("Public code repository","Analysis code and reproducibility files are available at https://github.com/liucong1994/COL18A1-TACE-bioinformatics","Completed")]
 files=[
 ("Manuscript_JHC.docx","Main manuscript","Upload as Microsoft Word manuscript"),
 ("Cover_Letter_JHC.docx","Cover letter","Upload as cover letter after author verification"),
